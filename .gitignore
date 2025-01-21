@@ -4,4 +4,5 @@ paper.pdf
 *.log
 *.blg
 *.bbl
+instance_generator.egg-info/
 
