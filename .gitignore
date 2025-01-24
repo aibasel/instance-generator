@@ -1,8 +1,10 @@
 __pycache__/
+instance_generator.egg-info/
+.venv/
+build/
 paper.pdf
 *.aux
 *.log
 *.blg
 *.bbl
-instance_generator.egg-info/
 
